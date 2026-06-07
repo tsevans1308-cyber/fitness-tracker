@@ -1,0 +1,48 @@
+.page { padding: 1rem 1rem 6rem; max-width: 500px; margin: 0 auto; }
+.header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
+.title { font-size: 20px; font-weight: 700; }
+.datePicker {
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px;
+  padding: 0.4rem 0.6rem; color: var(--text); font-size: 13px;
+}
+.loading { padding: 3rem; text-align: center; color: var(--text-muted); }
+
+.scoreBox { display: flex; flex-direction: column; align-items: center; margin-bottom: 1.5rem; }
+.scoreCircle { position: relative; width: 96px; height: 96px; }
+.ring { width: 100%; height: 100%; }
+.scoreText {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-size: 22px; font-weight: 700;
+}
+.scoreSub { margin-top: 0.4rem; font-size: 13px; color: var(--text-muted); }
+
+.list { display: flex; flex-direction: column; gap: 0.45rem; margin-bottom: 1.25rem; }
+.item {
+  display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem 1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  cursor: pointer; text-align: left; transition: border-color 0.15s, background 0.15s;
+  width: 100%;
+}
+.item.done { background: var(--surface-2); border-color: var(--accent); }
+.checkBox {
+  width: 24px; height: 24px; border-radius: 6px; border: 2px solid var(--border);
+  background: var(--surface-2); display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 700; color: var(--green); flex-shrink: 0;
+}
+.done .checkBox { background: var(--accent-dim); border-color: var(--accent); }
+.itemText { display: flex; flex-direction: column; gap: 1px; }
+.itemLabel { font-size: 14px; }
+.itemNote { font-size: 11px; color: var(--text-muted); }
+
+.notesWrap { margin-bottom: 1rem; }
+.notesLabel { display: block; font-size: 13px; font-weight: 600; color: var(--text-muted); margin-bottom: 0.4rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.notes {
+  width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+  padding: 0.65rem 0.85rem; color: var(--text); font-size: 14px; resize: none;
+}
+
+.saveBtn {
+  width: 100%; padding: 0.8rem; background: var(--accent); border: none; border-radius: 10px;
+  color: #fff; font-size: 15px; font-weight: 600; cursor: pointer;
+}
+.saveBtn:disabled { opacity: 0.6; cursor: not-allowed; }

@@ -1,0 +1,71 @@
+.page { padding: 1rem 1rem 6rem; max-width: 600px; margin: 0 auto; }
+.header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.title { font-size: 20px; font-weight: 700; }
+.datePicker {
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px;
+  padding: 0.4rem 0.6rem; color: var(--text); font-size: 13px;
+}
+.loading { padding: 3rem; text-align: center; color: var(--text-muted); }
+
+.toggleRow { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+.toggleBtn {
+  flex: 1; padding: 0.55rem; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text-muted); cursor: pointer; font-size: 14px;
+  transition: all 0.15s;
+}
+.toggleBtn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.macroSummary {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  padding: 1rem; margin-bottom: 1rem; display: flex; flex-direction: column; gap: 0.6rem;
+}
+.kcalBadge { font-size: 22px; font-weight: 700; color: var(--text); margin-bottom: 0.25rem; }
+
+.macroBarWrap { display: flex; flex-direction: column; gap: 4px; }
+.macroBarLabel { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-muted); }
+.macroBarBg { background: var(--surface-2); border-radius: 4px; height: 6px; overflow: hidden; }
+.macroBarFill { height: 100%; border-radius: 4px; transition: width 0.3s; }
+
+.mealList { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1rem; }
+.mealCard {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  padding: 0.75rem 1rem; transition: border-color 0.15s;
+}
+.mealCard.mealDone { border-color: var(--accent-dim); }
+.mealTop { display: flex; align-items: center; gap: 0.75rem; }
+.mealCheck {
+  width: 26px; height: 26px; border-radius: 6px; border: 2px solid var(--border);
+  background: var(--surface-2); color: var(--green); font-size: 14px; font-weight: 700;
+  cursor: pointer; flex-shrink: 0; display: flex; align-items: center; justify-content: center;
+}
+.mealDone .mealCheck { background: var(--accent-dim); border-color: var(--accent); }
+.mealText { display: flex; flex-direction: column; gap: 1px; flex: 1; min-width: 0; }
+.mealLabel { font-size: 14px; font-weight: 500; }
+.mealDetail { font-size: 11px; color: var(--text-muted); white-space: normal; }
+.mealDefaults { font-size: 11px; color: var(--text-muted); white-space: nowrap; }
+
+.mealMacros { display: flex; gap: 0.5rem; margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px solid var(--border); }
+.macroInput { display: flex; flex-direction: column; gap: 3px; flex: 1; }
+.macroInput span { font-size: 11px; color: var(--text-muted); text-transform: uppercase; }
+.macroInput input {
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 6px;
+  padding: 0.35rem 0.5rem; color: var(--text); font-size: 14px; text-align: center; width: 100%;
+}
+
+.section { margin-bottom: 1rem; }
+.sectionTitle { font-size: 14px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.checkGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; }
+.checkGrid { display: flex; flex-direction: column; gap: 0.4rem; }
+.checkBtn {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+  padding: 0.55rem 0.75rem; color: var(--text-muted); cursor: pointer; font-size: 13px;
+  text-align: left; transition: all 0.15s; display: flex; flex-direction: column; gap: 2px;
+}
+.checkBtn.checkDone { background: var(--accent-dim); border-color: var(--accent); color: var(--text); }
+.suppDetail { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+
+.saveBtn {
+  width: 100%; padding: 0.8rem; background: var(--accent); border: none; border-radius: 10px;
+  color: #fff; font-size: 15px; font-weight: 600; cursor: pointer;
+}
+.saveBtn:disabled { opacity: 0.6; cursor: not-allowed; }

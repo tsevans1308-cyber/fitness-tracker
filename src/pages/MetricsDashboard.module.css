@@ -1,0 +1,31 @@
+.page { padding: 1rem 1rem 6rem; max-width: 700px; margin: 0 auto; }
+.title { font-size: 20px; font-weight: 700; margin-bottom: 1.25rem; }
+.loading { padding: 3rem; text-align: center; color: var(--text-muted); }
+
+.chart {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 1rem; margin-bottom: 1rem;
+}
+.chartHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem; }
+.chartTitle { font-size: 15px; font-weight: 600; }
+.empty { color: var(--text-muted); text-align: center; padding: 2rem; font-size: 13px; }
+
+.rangeGroup { display: flex; gap: 4px; }
+.rangeBtn {
+  padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--text-muted); font-size: 12px; cursor: pointer;
+}
+.rangeBtnActive { background: var(--accent-dim); border-color: var(--accent); color: var(--text); }
+
+.liftSelect {
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 6px;
+  padding: 4px 8px; color: var(--text); font-size: 12px; cursor: pointer;
+}
+
+/* Daily grid for macro consistency */
+.dayGrid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.dayCell {
+  aspect-ratio: 1; border-radius: 4px; display: flex; align-items: center;
+  justify-content: center; cursor: default;
+}
+.dayCellLabel { font-size: 10px; color: rgba(255,255,255,0.7); font-weight: 600; }

@@ -1,0 +1,19 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.label { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; color: var(--text-muted); text-transform: uppercase; }
+.value { font-size: 1.75rem; font-weight: 700; color: var(--text); line-height: 1; }
+.unit { font-size: 0.9rem; font-weight: 500; color: var(--text-muted); }
+.sub { font-size: 11px; color: var(--text-muted); margin-top: 0.15rem; }
+.empty { color: var(--border); }
+
+.green { border-left: 3px solid var(--green); }
+.red { border-left: 3px solid var(--red); }
+.yellow { border-left: 3px solid var(--yellow); }

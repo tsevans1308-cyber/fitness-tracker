@@ -1,0 +1,45 @@
+.page { padding: 1.5rem; max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; }
+.loading { padding: 3rem; text-align: center; color: var(--text-muted); }
+.title { font-size: 1.4rem; font-weight: 700; }
+.empty { color: var(--text-muted); padding: 2rem; text-align: center; }
+
+.week {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.weekHeader {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.6rem 1rem;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+.weekLabel { font-weight: 700; font-size: 13px; color: var(--accent); font-variant-numeric: tabular-nums; }
+.weekDates { font-size: 12px; color: var(--text-muted); }
+.sessions { margin-left: auto; font-size: 12px; font-weight: 600; color: var(--text-muted); }
+
+.row { display: flex; gap: 0; border-bottom: 1px solid var(--border); }
+
+.col {
+  flex: 1;
+  padding: 0.65rem 0.85rem;
+  border-right: 1px solid var(--border);
+}
+.col:last-child { border-right: none; }
+
+.colLabel { font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.2rem; }
+.colVal { font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.colSub { font-size: 11px; font-weight: 600; margin-top: 0.1rem; }
+
+.liftsRow { display: flex; gap: 0; }
+.liftCell { flex: 1; padding: 0.65rem 0.85rem; border-right: 1px solid var(--border); }
+.liftCell:last-child { border-right: none; }
+.liftVal { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--accent); }
+
+.green { color: var(--green); }
+.yellow { color: var(--yellow); }
+.red { color: var(--red); }
